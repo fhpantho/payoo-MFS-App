@@ -19,18 +19,25 @@
 
     <!-- starting the login menu -->
 
-    <form class="bg-white p-5 rounded-xl max-w-[350px]" action="">
+    <div class="brand h-[130px] w-[300px] flex justify-center items-center bg-[url(./assets/bg.png)] bg-cover">
+        <img src="./assets/Group.png" alt="">
+    </div>
+
+    <form class="bg-white p-5 rounded-xl max-w-[350px]">
         <div class="w-full">
             <label class="font-semibold" for="">Mobile Number</label>
-            <input type="text" placeholder="Enter Your Number" class="input mt-5 rounded-3xl bg-[#F4F5F7]" />
+            <input id="Mobile-Number" type="text" placeholder="Enter Your Number" class="input mt-5 rounded-3xl bg-[#F4F5F7]" />
         </div>
 
         <div class="mt-5">
             <label class="font-semibold" for="">4 Digit Pin</label>
-            <input type="text" placeholder="Enter 4 Digit Pin" class="input mt-5 rounded-3xl bg-[#F4F5F7]" />
+            <input id="pin-number" type="text" placeholder="Enter 4 Digit Pin" class="input mt-5 rounded-3xl bg-[#F4F5F7]" />
+        </div>
+        <div id="warn" class="text-red-700 text-sm text-center mt-3">
+
         </div>
 
-        <button class="btn mt-5 w-full bg-[#0874F2] rounded-3xl hover:bg-[#F4F5F7] border-[#0874F2] hover:shadow-lg text-white text-xl hover:text-black">Login</button>
+        <button id="login-button" class="btn mt-5 w-full bg-[#0874F2] rounded-3xl hover:bg-[#F4F5F7] border-[#0874F2] hover:shadow-lg text-white text-xl hover:text-black">Login</button>
     </form>
 
 
