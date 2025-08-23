@@ -1,18 +1,136 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-     <!-- linking daisy UI and taiwind css -->
+    <!-- linking daisy UI and taiwind css -->
     <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
 
     <!-- linking cusotom css -->
 
     <link rel="stylesheet" href="./style/style.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+        integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
     <title>Document</title>
 </head>
-<body>
-    <p>I am main file </p>
+
+<body class="bg-[#F4F5F7]  h-[100vh]">
+
+    <div class="home-section max-w-[380px] mx-auto bg-white px-3 py-5">
+        <nav class="flex items-center justify-between py-4 border-b-1 border-gray-500">
+            <div class="logo-balance flex items-center gap-3">
+                <img class="w-[40px]" src="./assets/Group.png" alt="Group">
+                <div class="balance">
+                    <h1 class="text-[18px] font-extrabold">$
+                        <span id="Money"></span>
+
+                    </h1>
+                    <p class="text-[14px] text-[#08080874]">
+                        Available balance
+                    </p>
+                </div>
+            </div>
+            <div class="logout">
+                <button id="Logout-button" class="btn rounded-xl flex items-center justify-between"><i
+                        class="rotate-180 fa-solid fa-right-from-bracket"></i> Logout</button>
+            </div>
+        </nav>
+
+        <section class="welcome my-[32px]">
+            <h1 class="text-2xl font-bold text-[#080808]">
+                🔥 Welcome to Payooo!
+            </h1>
+            <p class="text-[#0808086e] text-[16px]">
+                Enjoy easy and convenient financial services with us. Cashout charge is low and
+            </p>
+        </section>
+
+        <div class="navigation grid w-full grid-cols-3 grid-rows-2 gap-4">
+            <button class="btn w-[110px] h-[90px] flex flex-col items-center justify-center rounded-2xl">
+                <img src="./assets/wallet1.png" alt="wallet1">
+                <h3 class="text-[14px]">Add Money</h3>
+            </button>
+
+            <button class="btn w-[110px] h-[90px] flex flex-col items-center justify-center rounded-2xl">
+                <img src="./assets/send1.png" alt="send1">
+                <h3 class="text-[14px]">Cash out</h3>
+            </button>
+
+            <button class="btn w-[110px] h-[90px] flex flex-col items-center justify-center rounded-2xl">
+                <img src="./assets/money1.png" alt="money1">
+                <h3 class="text-[14px]">Transfer Money</h3>
+            </button>
+
+            <button class="btn w-[110px] h-[90px] flex flex-col items-center justify-center rounded-2xl">
+                <img src="./assets/bonus1.png" alt="bonus1">
+                <h3 class="text-[14px]">Get bonus</h3>
+            </button>
+
+            <button class="btn w-[110px] h-[90px] flex flex-col items-center justify-center rounded-2xl">
+                <img src="./assets/purse1.png" alt="purse1">
+                <h3 class="text-[14px]">Pay bil</h3>
+            </button>
+
+            <button class="btn w-[110px] h-[90px] flex flex-col items-center justify-center rounded-2xl">
+                <img src="./assets/transaction1.png" alt="transaction1">
+                <h3 class="text-[14px]">Transiction</h3>
+            </button>
+
+
+        </div>
+    </div>
+
+
+    <div class="home-section max-w-[380px] mx-auto bg-[#F4F5F7] px-3 py-5 flex justify-center">
+        <form class="bg-white p-5 rounded-xl max-w-[350px] flex flex-col">
+            <label class="font-semibold">Select a bank</label>
+            <select class="select mt-5 rounded-3xl bg-[#F4F5F7]">
+                <option>select a bank</option>
+                <option>DBBL</option>
+                <option>SBL</option>
+                <option>IBBL</option>
+                <option>SIBL</option>
+                <option>Exim Bank</option>
+                <option>Agrani Bank</option>
+                <option>IFIC</option>
+                <option>Janata Bank</option>
+                <option>Brac Bank</option>
+                
+            </select>
+            
+
+            <div class="w-full mt-5">
+                <label class="font-semibold" for="">Bank Account Number</label>
+                <input id="Bank-account-Number" type="text" placeholder="Enter Your Bank Account Number"
+                    class="input mt-5 rounded-3xl bg-[#F4F5F7]" />
+            </div>
+
+            <div class="w-full mt-5">
+                <label class="font-semibold" for="">Amount to add</label>
+                <input id="Amount-add" type="text" placeholder="Enter Your Amount"
+                    class="input mt-5 rounded-3xl bg-[#F4F5F7]" />
+            </div>
+            <div id="warn" class="text-red-700 text-sm text-center mt-3"></div>
+
+            <div class="mt-5">
+                <label class="font-semibold" for="">4 Digit Pin</label>
+                <input id="add-money-pin-number" type="text" placeholder="Enter 4 Digit Pin"
+                    class="input mt-5 rounded-3xl bg-[#F4F5F7]" />
+            </div>
+
+            <button id="add-money"
+                class="btn mt-5 w-full bg-[#0874F2] rounded-3xl hover:bg-[#F4F5F7] border-[#0874F2] hover:shadow-lg text-white text-xl hover:text-black">Add
+                Money</button>
+        </form>
+    </div>
+
+
+
+    <script src="./script/script.js"></script>
 </body>
+
 </html>
